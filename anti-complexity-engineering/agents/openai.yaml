@@ -1,4 +1,4 @@
 interface:
   display_name: "Anti-Complexity Engineering"
-  short_description: "Avoid excess layers and tests; finish replacements and cleanup."
-  default_prompt: "Use $anti-complexity-engineering to deliver the requested outcome with justified defenses and proportionate checks, finish affected callers, and remove code made obsolete without losing supported behavior."
+  short_description: "Avoid excess layers, tests, and ceremony; finish replacements and cleanup; keep research procedures proportional."
+  default_prompt: "Use $anti-complexity-engineering to deliver the requested outcome with justified defenses and proportionate checks, finish affected callers, and remove code made obsolete without losing supported behavior. In research or evaluation work, keep only procedures someone will actually run."
