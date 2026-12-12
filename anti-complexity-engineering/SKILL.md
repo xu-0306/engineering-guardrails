@@ -1,6 +1,6 @@
 ---
 name: anti-complexity-engineering
-description: Keep implementation, defensive logic, and verification proportional when designing, fixing, replacing, or reviewing code. Use for unnecessary layers or fallbacks, expanding test scope, incomplete replacement of old paths, and dead code left by a change. Complete affected callers and cleanup without turning a local fix into a whole-repository audit. Scale down for mechanical edits.
+description: Keep implementation, defensive logic, and verification proportional when designing, fixing, replacing, or reviewing code, and when planning research methods, evaluation protocols, or academic writing. Use for unnecessary layers or fallbacks, expanding test scope, incomplete replacement of old paths, dead code left by a change, and procedures nobody will execute or that borrow a stricter norm than comparable work uses. Complete affected callers and cleanup without turning a local fix into a whole-repository audit. Scale down for mechanical edits.
 ---
 
 # Anti-Complexity Engineering
@@ -14,7 +14,7 @@ Deliver the user's requested outcome with the fewest concepts and steps that act
 - Use the user's requested behavior and agreed acceptance criteria as the definition of done. If they are clear, proceed; do not require another specification or confirmation.
 - Add work only when it serves that outcome or is a necessary dependency. Explain a newly discovered dependency in terms of what it blocks. Optional improvements must not block delivery.
 - Do not silently raise the acceptance bar or turn an implementation preference into a product requirement. Incorporate user-approved scope changes; ask only when a material ambiguity cannot be resolved from context.
-- Reassess inherited plans, agent suggestions, and old TODOs against the current goal. They are not automatically requirements.
+- Reassess inherited plans, agent suggestions, and old TODOs against the current goal. They are not automatically requirements. The same holds for inherited research or evaluation procedures, such as pre-registration, external timestamps, or multi-rater adjudication: before adding or keeping one, name who will actually execute it and which comparable work in the target genre requires it. If either is missing, drop the procedure and describe what was actually done; do not layer disclaimers or appendices over it. Internal working notes are provenance, not published commitments.
 - Complete the requested behavior and the cleanup made necessary by this change, then deliver after the relevant checks pass. Removing what the change made obsolete is part of completion; speculative hardening and unrelated cleanup are not.
 
 ## Reuse Before Adding Concepts
